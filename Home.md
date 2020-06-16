@@ -37,6 +37,7 @@ Plus, check out Prettier's [Option Philosophy](https://prettier.io/docs/en/optio
   > Installing [yarn](https://yarnpkg.com/) with [brew](https://brew.sh/) is recommended: `brew install yarn`
 2. Call `yarn install` in the terminal.
   > See [yarn install documentation](https://yarnpkg.com/lang/en/docs/cli/install/) for more options.  For example, calling `yarn install --check-files` verifies that already installed files in `node_modules` did not get removed.
+If you've already called `yarn install` and you want to "reinstall", delete the `node_modules` directory (e.g. `rm -rf node_modules`) and call `yarn install` again.
 
 And that's it! :tada:
 
@@ -49,6 +50,7 @@ Behind the scenes the following packages are also installed:
 - [@lwc/eslint-plugin-lwc](https://github.com/salesforce/eslint-plugin-lwc): eslint for lwc
 - [@salesforce/eslint-config-lwc](https://github.com/salesforce/eslint-config-lwc): eslint for lwc
 - [@salesforce/sfdx-lwc-jest](https://github.com/salesforce/sfdx-lwc-jest): lwc [jest](https://jestjs.io/) tests
+- [@salesforce/sa11y](https://github.com/salesforce/sa11y): Salesforce Accessibility Automated Testing Libraries and Tools
 
 ## How to use `prettier` and `prettier-plugin-apex`
 
